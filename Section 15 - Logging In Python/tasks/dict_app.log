@@ -1,0 +1,5 @@
+2027-01-01 11:48:50,782 - DEBUG - This is a debug message
+2027-01-01 11:48:50,783 - INFO - This is an info message
+2027-01-01 11:48:50,784 - WARNING - This is a warning message
+2027-01-01 11:48:50,785 - ERROR - This is an error message
+2027-01-01 11:48:50,786 - CRITICAL - This is a critical message

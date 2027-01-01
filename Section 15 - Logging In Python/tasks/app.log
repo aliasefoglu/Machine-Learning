@@ -1,0 +1,10 @@
+2027-01-01 11:27:06,742 - INFO - This is info message 99
+2027-01-01 11:27:06,745 - WARNING - This is warning message 99
+2027-01-01 11:27:06,746 - ERROR - This is error message 99
+2027-01-01 11:27:06,746 - CRITICAL - This is critical message 99
+2027-01-01 11:33:06,994 - ERROR - An exception occurred
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Temp\ipykernel_15848\2383183362.py", line 11, in log_exception
+    1/0  # This will raise a ZeroDivisionError
+    ~^~
+ZeroDivisionError: division by zero

@@ -1,0 +1,6 @@
+2027-01-01 11:33:06,994 - ERROR - An exception occurred
+Traceback (most recent call last):
+  File "C:\Users\Ali\AppData\Local\Temp\ipykernel_15848\2383183362.py", line 11, in log_exception
+    1/0  # This will raise a ZeroDivisionError
+    ~^~
+ZeroDivisionError: division by zero

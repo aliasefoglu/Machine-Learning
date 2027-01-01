@@ -1,0 +1,8 @@
+2027-01-01 12:14:22,767 - __main__ - INFO - Main module started
+2027-01-01 12:14:22,768 - module_a - INFO - Module A function started
+2027-01-01 12:14:22,768 - module_a - DEBUG - This is a debug message from Module A
+2027-01-01 12:14:22,768 - module_a - INFO - Module A function finished
+2027-01-01 12:14:22,769 - module_b - INFO - Module B function started
+2027-01-01 12:14:22,769 - module_b - DEBUG - This is a debug message from Module B
+2027-01-01 12:14:22,769 - module_b - INFO - Module B function finished
+2027-01-01 12:14:22,769 - __main__ - INFO - Main module finished

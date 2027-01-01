@@ -1,0 +1,15 @@
+2027-01-01 11:43:22,184 - DEBUG - test_function - 11 - This is a debug message from test_function
+2027-01-01 11:43:22,184 - INFO - test_function - 12 - This is an info message from test_function
+2027-01-01 11:43:22,185 - WARNING - test_function - 13 - This is a warning message from test_function
+2027-01-01 11:43:22,185 - ERROR - test_function - 14 - This is an error message from test_function
+2027-01-01 11:43:22,185 - CRITICAL - test_function - 15 - This is a critical message from test_function
+2027-01-01 11:45:25,933 - DEBUG - test_function - 10 - This is a debug message from test_function
+2027-01-01 11:45:25,933 - DEBUG - test_function - 10 - This is a debug message from test_function, User ID: 67890, Session ID: fghij
+2027-01-01 11:45:25,937 - INFO - test_function - 11 - This is an info message from test_function
+2027-01-01 11:45:25,937 - INFO - test_function - 11 - This is an info message from test_function, User ID: 67890, Session ID: fghij
+2027-01-01 11:45:25,937 - WARNING - test_function - 12 - This is a warning message from test_function
+2027-01-01 11:45:25,937 - WARNING - test_function - 12 - This is a warning message from test_function, User ID: 67890, Session ID: fghij
+2027-01-01 11:45:25,937 - ERROR - test_function - 13 - This is an error message from test_function
+2027-01-01 11:45:25,937 - ERROR - test_function - 13 - This is an error message from test_function, User ID: 67890, Session ID: fghij
+2027-01-01 11:45:25,937 - CRITICAL - test_function - 14 - This is a critical message from test_function
+2027-01-01 11:45:25,937 - CRITICAL - test_function - 14 - This is a critical message from test_function, User ID: 67890, Session ID: fghij
